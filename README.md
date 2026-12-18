@@ -1,6 +1,8 @@
 # The Last Architects
 
-Public-facing landing page for **The Last Architects**, an open research group working across architecture, computation, ecology, and culture.
+Public home and research repository for **The Last Architects**, an independent open research group founded in 2026 by Di Yan.
+
+Read the group's public founding statement in [FOUNDING.md](FOUNDING.md).
 
 ## Run locally
 
