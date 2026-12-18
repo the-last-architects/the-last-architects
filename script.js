@@ -1,4 +1,4 @@
-const owner = document.body.dataset.githubOwner || "Enmani";
+const owner = document.body.dataset.githubOwner || "the-last-architects";
 const repo = document.body.dataset.githubRepo || "the-last-architects";
 
 document.querySelectorAll("[data-github-link]").forEach((link) => {

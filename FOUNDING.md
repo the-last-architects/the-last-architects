@@ -22,4 +22,4 @@ This repository is the group's public home. Research folders, notebook entries, 
 
 ## Stewardship
 
-The repository is currently stewarded by Di Yan through the GitHub account [@Enmani](https://github.com/Enmani).
+The repository is currently stewarded by Di Yan through the GitHub organization [the-last-architects](https://github.com/the-last-architects).
